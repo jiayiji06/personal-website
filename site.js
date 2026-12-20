@@ -153,3 +153,16 @@ if (projectFilters) {
     });
   });
 }
+
+const moreNav = document.querySelector('.more-nav');
+if (moreNav) {
+  document.addEventListener('click', event => {
+    if (!moreNav.contains(event.target)) moreNav.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && moreNav.open) {
+      moreNav.open = false;
+      moreNav.querySelector('summary').focus();
+    }
+  });
+}

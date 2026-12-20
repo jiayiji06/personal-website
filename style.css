@@ -557,3 +557,30 @@ figcaption { margin-top: .6rem; font-size: .84rem; }
   .mast-actions { flex-wrap: wrap; justify-content: flex-end; gap: .35rem .65rem; }
   .mast-actions nav { flex-wrap: wrap; justify-content: flex-end; }
 }
+
+.more-nav { position: relative; z-index: 20; }
+.more-nav summary {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  list-style: none;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.more-nav summary::-webkit-details-marker { display: none; }
+.more-nav[open] summary, .more-nav summary:hover { border-color: var(--accent); color: var(--accent); }
+.mast .more-nav nav {
+  position: absolute;
+  inset: calc(100% + .55rem) 0 auto auto;
+  display: grid;
+  gap: 0;
+  width: min(17rem, 75vw);
+  background: #111;
+  border: 1px solid var(--line);
+  padding: .35rem;
+}
+.more-nav nav a { padding: .65rem .75rem; }
+.more-nav nav a:hover, .more-nav nav a:focus-visible { background: #202020; }
