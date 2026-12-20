@@ -584,3 +584,11 @@ figcaption { margin-top: .6rem; font-size: .84rem; }
 }
 .more-nav nav a { padding: .65rem .75rem; }
 .more-nav nav a:hover, .more-nav nav a:focus-visible { background: #202020; }
+
+.case-contents { margin-top: 2rem; }
+.case-contents ol { display: flex; flex-wrap: wrap; gap: .6rem 1.8rem; padding-left: 1.2rem; color: var(--muted); font-size: .9rem; }
+.case-contents a:hover { color: var(--accent); }
+.case-section { scroll-margin-top: 1.5rem; }
+.case-data { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .9rem; }
+.case-data caption { text-align: left; margin-bottom: .6rem; color: var(--muted); }
+.case-data th, .case-data td { text-align: right; padding: .3rem .6rem; border-bottom: 1px solid var(--line); }
