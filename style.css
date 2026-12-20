@@ -592,3 +592,20 @@ figcaption { margin-top: .6rem; font-size: .84rem; }
 .case-data { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .9rem; }
 .case-data caption { text-align: left; margin-bottom: .6rem; color: var(--muted); }
 .case-data th, .case-data td { text-align: right; padding: .3rem .6rem; border-bottom: 1px solid var(--line); }
+
+.case-section .case-equation {
+  margin-block: 1.25rem;
+  padding: .85rem 1rem;
+  border-inline-start: 2px solid var(--accent);
+  background: #111;
+}
+.case-equation figcaption { margin-top: 0; }
+.case-equation .equation {
+  color: var(--ink);
+  font-family: ui-monospace, monospace;
+  font-size: clamp(.86rem, 1.8vw, 1.13rem);
+  overflow-wrap: anywhere;
+}
+.case-checks { color: var(--muted); padding-inline-start: 1.2rem; }
+.case-checks li + li { margin-top: .5rem; }
+.case-checks li::marker { color: var(--accent); }
