@@ -137,3 +137,19 @@ if (story || timeline) {
   reducedMotion.addEventListener("change", scheduleRender);
   scheduleRender();
 }
+
+const projectFilters = document.querySelector('.project-filters');
+if (projectFilters) {
+  const options = projectFilters.querySelectorAll('button');
+  const projects = document.querySelectorAll('.project-cards > li');
+  projectFilters.hidden = false;
+  projectFilters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const field = button.textContent;
+    options.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+    projects.forEach(project => {
+      project.hidden = field !== 'All' && project.dataset.field !== field;
+    });
+  });
+}
