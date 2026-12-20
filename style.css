@@ -547,3 +547,13 @@ figcaption { margin-top: .6rem; font-size: .84rem; }
 @media (max-width: 650px) {
   .project-cards, .case-section { grid-template-columns: minmax(0, 1fr); }
 }
+
+.about-page .intro, .about-direction { max-width: 59ch; }
+.about-direction { margin-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--line); padding-top: 1.35rem; }
+.about-direction h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
+.about-direction p { color: var(--muted); margin-top: .65rem; }
+.about-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 2rem; }
+@media (max-width: 430px) {
+  .mast-actions { flex-wrap: wrap; justify-content: flex-end; gap: .35rem .65rem; }
+  .mast-actions nav { flex-wrap: wrap; justify-content: flex-end; }
+}
